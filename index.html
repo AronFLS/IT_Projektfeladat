@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="hu">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cím</title>
+    <title>Maxed - Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,13 +16,13 @@
     />
     <link rel="stylesheet" href="css/stilus.css" />
   </head>
-  <body>
+  <body id="homepage">
     <header>
-      <h1>Title</h1>
+      <p class="title">Maxed</p>
       <nav>
         <ul>
           <li class="active_li">
-            <a href="index.html" aria-label="Kezdőlap">
+            <a href="index.html" aria-label="HomePage">
               <span class="nav_desktop">Home</span>
               <span class="nav_mobile">
                 <i class="fa-solid fa-house" aria-hidden="true"></i>
@@ -30,29 +30,22 @@
             </a>
           </li>
           <li class="nav">
-            <a href="gyakorlatok.html"
-              ><span class="nav_desktop">Gyakorlatok</span
+            <a href="exercises.html"
+              ><span class="nav_desktop">Exercises</span
               ><span class="nav_mobile"
                 ><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span
             ></a>
           </li>
           <li class="nav">
-            <a href="edzestervek.html"
-              ><span class="nav_desktop">Edzéstervek</span
-              ><span class="nav_mobile"
-                ><i class="fa-solid fa-list-check" aria-hidden="true"></i></span
-            ></a>
-          </li>
-          <li class="nav">
-            <a href="kalkulator.html"
-              ><span class="nav_desktop">Kalkulátor</span
+            <a href="calculator.html"
+              ><span class="nav_desktop">Calculator</span
               ><span class="nav_mobile"
                 ><i class="fa-solid fa-calculator" aria-hidden="true"></i></span
             ></a>
           </li>
           <li class="nav">
-            <a href="kapcsolat.html"
-              ><span class="nav_desktop">Kapcsolat</span
+            <a href="logpb.html"
+              ><span class="nav_desktop">LogPB</span
               ><span class="nav_mobile"
                 ><i class="fa-solid fa-envelope" aria-hidden="true"></i></span
             ></a>
@@ -60,5 +53,59 @@
         </ul>
       </nav>
     </header>
+    <main id="homemain">
+      <section class="hero">
+        <h1>Build your next workout</h1>
+        <img
+          class="homeimg"
+          id="imgone"
+          src="img/imgone.jpg"
+          alt="Person performing hammer curls in a gym"
+        />
+        <p>
+          Explore exercises by muscle group and equipment, or estimate your
+          one-rep max to help plan your training.
+        </p>
+        <div class="hero-links">
+          <a href="exercises.html">Browse exercises</a>
+          <a href="calculator.html">Try the calculator</a>
+        </div>
+      </section>
+
+      <section class="secondary">
+        <img
+          class="homeimg"
+          id="imgtwo"
+          src="img/imgtwo.jpg"
+          alt="Person performing a barbell squat in a gym"
+        />
+        <h2 id="features-heading">What you can do</h2>
+
+        <article>
+          <h3>Find exercises</h3>
+          <p>Search the exercise library and filter by muscle group.</p>
+          <a href="exercises.html">Explore exercises</a>
+        </article>
+
+        <article>
+          <h3>Estimate your strength</h3>
+          <p>
+            Use your lifted weight and repetitions to estimate your one-rep max.
+          </p>
+          <a href="calculator.html">Open the calculator</a>
+        </article>
+        <article>
+          <h3>Log your personal best</h3>
+          <p>
+            Save your personal best in multiple exercises to see your progress.
+          </p>
+          <a href="logpb.html">Submit PB</a>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <p>Informatika és IT architektúra alapjai projektfeladat</p>
+      <p>Made by Stadler Áron - BCX716 - Corvinus</p>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maxed - Exercises</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/stilus.css" />
+    <script src="js/exercies.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <p class="title">Maxed</p>
+      <nav>
+        <ul>
+          <li class="nav">
+            <a href="index.html" aria-label="HomePage">
+              <span class="nav_desktop">Home</span>
+              <span class="nav_mobile">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+              </span>
+            </a>
+          </li>
+          <li class="active_li">
+            <a href="exercises.html"
+              ><span class="nav_desktop">Exercises</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span
+            ></a>
+          </li>
+          <li class="nav">
+            <a href="calculator.html"
+              ><span class="nav_desktop">Calculator</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-calculator" aria-hidden="true"></i></span
+            ></a>
+          </li>
+          <li class="nav">
+            <a href="logpb.html"
+              ><span class="nav_desktop">LogPB</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-envelope" aria-hidden="true"></i></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 id="exercise-h1">Exercise Library</h1>
+      <div class="search-container">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search exercises..."
+          autocomplete="off"
+        />
+
+        <select id="muscle-filter">
+          <option value="">All muscle groups</option>
+        </select>
+
+        <button id="clear-search" type="button">Clear</button>
+      </div>
+      <p id="exercise-count"></p>
+      <p id="status-message">Loading exercises...</p>
+
+      <section id="exercise-grid" class="exercise-grid"></section>
+
+      <button id="load-more" hidden>Load more exercises</button>
+    </main>
+    <footer>
+      <p>Informatika és IT architektúra alapjai projektfeladat</p>
+      <p>Made by Stadler Áron - BCX716 - Corvinus</p>
+    </footer>
+  </body>
+</html>

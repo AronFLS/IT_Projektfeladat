@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maxed - Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/stilus.css" />
+    <script src="js/calculator.js" defer></script>
+  </head>
+  <body class="calculator">
+    <header>
+      <p class="title">Maxed</p>
+      <nav>
+        <ul>
+          <li class="nav">
+            <a href="index.html" aria-label="HomePage">
+              <span class="nav_desktop">Home</span>
+              <span class="nav_mobile">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+              </span>
+            </a>
+          </li>
+          <li class="nav">
+            <a href="exercises.html"
+              ><span class="nav_desktop">Exercises</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span
+            ></a>
+          </li>
+          <li class="active_li">
+            <a href="calculator.html"
+              ><span class="nav_desktop">Calculator</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-calculator" aria-hidden="true"></i></span
+            ></a>
+          </li>
+          <li class="nav">
+            <a href="logpb.html"
+              ><span class="nav_desktop">LogPB</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-envelope" aria-hidden="true"></i></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <h1>OneRepMax Calculator</h1>
+        <form class="calculator-form">
+          <div class="form-group">
+            <label for="weight">Weight (kg):</label>
+            <input
+              type="number"
+              class="input"
+              id="weight"
+              name="weight"
+              value="0"
+              min="1"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="repetition">Repetition:</label>
+            <input
+              type="number"
+              class="input"
+              id="repetition"
+              name="repetition"
+              value="0"
+              min="1"
+              required
+            />
+          </div>
+
+          <button type="submit">Calculate</button>
+        </form>
+        <div class="table-container">
+          <table>
+            <caption>
+              One-rep max results by percentage
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">
+                  <i class="fa-solid fa-percent"></i>
+                  <p class="table-text">Percentage</p>
+                </th>
+                <th scope="col">Weight</th>
+                <th scope="col">
+                  <i class="fa-solid fa-repeat"></i>
+                  <p class="table-text">Repetition</p>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-percent="100">100%</td>
+                <td class="weightResult">-</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td data-percent="95">95%</td>
+                <td class="weightResult">-</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td data-percent="90">90%</td>
+                <td class="weightResult">-</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td data-percent="85">85%</td>
+                <td class="weightResult">-</td>
+                <td>6</td>
+              </tr>
+              <tr>
+                <td data-percent="80">80%</td>
+                <td class="weightResult">-</td>
+                <td>8</td>
+              </tr>
+              <tr>
+                <td data-percent="75">75%</td>
+                <td class="weightResult">-</td>
+                <td>10</td>
+              </tr>
+              <tr>
+                <td data-percent="70">70%</td>
+                <td class="weightResult">-</td>
+                <td>12</td>
+              </tr>
+              <tr>
+                <td data-percent="65">65%</td>
+                <td class="weightResult">-</td>
+                <td>16</td>
+              </tr>
+              <tr>
+                <td data-percent="60">60%</td>
+                <td class="weightResult">-</td>
+                <td>20</td>
+              </tr>
+              <tr>
+                <td data-percent="55">55%</td>
+                <td class="weightResult">-</td>
+                <td>24</td>
+              </tr>
+              <tr>
+                <td data-percent="50">50%</td>
+                <td class="weightResult">-</td>
+                <td>30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <p>Informatika és IT architektúra alapjai projektfeladat</p>
+      <p>Made by Stadler Áron - BCX716 - Corvinus</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maxed - Log PB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/stilus.css" />
+    <script src="js/log.js" defer></script>
+  </head>
+  <body class="logpr">
+    <header>
+      <p class="title">Maxed</p>
+      <nav>
+        <ul>
+          <li class="nav">
+            <a href="index.html" aria-label="HomePage">
+              <span class="nav_desktop">Home</span>
+              <span class="nav_mobile">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+              </span>
+            </a>
+          </li>
+          <li class="nav">
+            <a href="exercises.html"
+              ><span class="nav_desktop">Exercises</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span
+            ></a>
+          </li>
+
+          <li class="nav">
+            <a href="calculator.html"
+              ><span class="nav_desktop">Calculator</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-calculator" aria-hidden="true"></i></span
+            ></a>
+          </li>
+          <li class="active_li">
+            <a href="logpb.html"
+              ><span class="nav_desktop">LogPB</span
+              ><span class="nav_mobile"
+                ><i class="fa-solid fa-envelope" aria-hidden="true"></i></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <article class="logpr-card">
+        <h1>Log Personal Best</h1>
+        <div class="logpr-formcontainer">
+          <form id="logpr-form">
+            <div class="input">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="input">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="input">
+              <label for="exercise">Exercise:</label>
+              <select name="exercise" id="exercise" required>
+                <option value="">Choose exercise...</option>
+                <option value="bench">Benchpress</option>
+                <option value="squat">Squat</option>
+                <option value="deadlift">Deadlift</option>
+              </select>
+            </div>
+            <div class="input">
+              <label for="weight">Weight (kg): </label>
+              <input type="number" id="weight" name="weight" min="0" required />
+            </div>
+            <div class="input">
+              <label for="repetition">Repetition: </label>
+              <input
+                type="number"
+                id="repetition"
+                name="repetition"
+                min="0"
+                required
+              />
+            </div>
+            <div class="input">
+              <label for="date">Date: </label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="input">
+              <label for="description">How did it feel:</label>
+              <textarea name="description" id="description" rows="3"></textarea>
+            </div>
+            <div class="input checkbox">
+              <input type="checkbox" id="worldrecord" name="worldrecord" />
+              <label for="worldrecord">World record?</label>
+            </div>
+            <button type="submit" class="button">Submit</button>
+            <p id="log_status" class="log_status" aria-live="polite"></p>
+          </form>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <p>Informatika és IT architektúra alapjai projektfeladat</p>
+      <p>Made by Stadler Áron - BCX716 - Corvinus</p>
+    </footer>
+  </body>
+</html>
