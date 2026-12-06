@@ -305,6 +305,18 @@ nav .active_li a {
   display: none;
 }
 
+.calculator aside {
+  text-align: center;
+  background-color: var(--clr-light);
+  padding: 0.25rem;
+  border-radius: 20px;
+  max-width: 10rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.calculator h2 {
+  font-size: 1.25rem;
+}
 /* ----- Log Personal Best ----- */
 
 .logpr main {
@@ -629,12 +641,6 @@ nav .active_li a {
     grid-column: 1 / -1;
   }
 
-  .calculator h2 {
-    margin: 2rem 0 0;
-    padding: 1rem;
-    font-size: 1.5rem;
-  }
-
   .logpr-card {
     padding: 2.25rem;
   }
@@ -642,5 +648,19 @@ nav .active_li a {
   .logpr-card > h1,
   #exercise-h1 {
     font-size: 2.5rem;
+  }
+  .two-colums {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+  }
+
+  .two-colums main {
+    flex: 2;
+  }
+
+  .two-colums aside {
+    flex: 1;
+    margin-top: 2rem;
   }
 }

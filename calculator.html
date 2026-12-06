@@ -54,117 +54,125 @@
         </ul>
       </nav>
     </header>
-    <main>
-      <article>
-        <h1>OneRepMax Calculator</h1>
-        <form class="calculator-form">
-          <div class="form-group">
-            <label for="weight">Weight (kg):</label>
-            <input
-              type="number"
-              class="input"
-              id="weight"
-              name="weight"
-              value="0"
-              min="1"
-              required
-            />
-          </div>
+    <div class="two-colums">
+      <main>
+        <article>
+          <h1>OneRepMax Calculator</h1>
+          <form class="calculator-form">
+            <div class="form-group">
+              <label for="weight">Weight (kg):</label>
+              <input
+                type="number"
+                class="input"
+                id="weight"
+                name="weight"
+                value="0"
+                min="1"
+                required
+              />
+            </div>
 
-          <div class="form-group">
-            <label for="repetition">Repetition:</label>
-            <input
-              type="number"
-              class="input"
-              id="repetition"
-              name="repetition"
-              value="0"
-              min="1"
-              required
-            />
-          </div>
+            <div class="form-group">
+              <label for="repetition">Repetition:</label>
+              <input
+                type="number"
+                class="input"
+                id="repetition"
+                name="repetition"
+                value="0"
+                min="1"
+                required
+              />
+            </div>
 
-          <button type="submit">Calculate</button>
-        </form>
-        <div class="table-container">
-          <table>
-            <caption>
-              One-rep max results by percentage
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">
-                  <i class="fa-solid fa-percent"></i>
-                  <p class="table-text">Percentage</p>
-                </th>
-                <th scope="col">Weight</th>
-                <th scope="col">
-                  <i class="fa-solid fa-repeat"></i>
-                  <p class="table-text">Repetition</p>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-percent="100">100%</td>
-                <td class="weightResult">-</td>
-                <td>1</td>
-              </tr>
-              <tr>
-                <td data-percent="95">95%</td>
-                <td class="weightResult">-</td>
-                <td>2</td>
-              </tr>
-              <tr>
-                <td data-percent="90">90%</td>
-                <td class="weightResult">-</td>
-                <td>4</td>
-              </tr>
-              <tr>
-                <td data-percent="85">85%</td>
-                <td class="weightResult">-</td>
-                <td>6</td>
-              </tr>
-              <tr>
-                <td data-percent="80">80%</td>
-                <td class="weightResult">-</td>
-                <td>8</td>
-              </tr>
-              <tr>
-                <td data-percent="75">75%</td>
-                <td class="weightResult">-</td>
-                <td>10</td>
-              </tr>
-              <tr>
-                <td data-percent="70">70%</td>
-                <td class="weightResult">-</td>
-                <td>12</td>
-              </tr>
-              <tr>
-                <td data-percent="65">65%</td>
-                <td class="weightResult">-</td>
-                <td>16</td>
-              </tr>
-              <tr>
-                <td data-percent="60">60%</td>
-                <td class="weightResult">-</td>
-                <td>20</td>
-              </tr>
-              <tr>
-                <td data-percent="55">55%</td>
-                <td class="weightResult">-</td>
-                <td>24</td>
-              </tr>
-              <tr>
-                <td data-percent="50">50%</td>
-                <td class="weightResult">-</td>
-                <td>30</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </article>
-    </main>
+            <button type="submit">Calculate</button>
+          </form>
+          <div class="table-container">
+            <table>
+              <caption>
+                One-rep max results by percentage
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">
+                    <i class="fa-solid fa-percent"></i>
+                    <p class="table-text">Percentage</p>
+                  </th>
+                  <th scope="col">Weight</th>
+                  <th scope="col">
+                    <i class="fa-solid fa-repeat"></i>
+                    <p class="table-text">Repetition</p>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-percent="100">100%</td>
+                  <td class="weightResult">-</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td data-percent="95">95%</td>
+                  <td class="weightResult">-</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td data-percent="90">90%</td>
+                  <td class="weightResult">-</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td data-percent="85">85%</td>
+                  <td class="weightResult">-</td>
+                  <td>6</td>
+                </tr>
+                <tr>
+                  <td data-percent="80">80%</td>
+                  <td class="weightResult">-</td>
+                  <td>8</td>
+                </tr>
+                <tr>
+                  <td data-percent="75">75%</td>
+                  <td class="weightResult">-</td>
+                  <td>10</td>
+                </tr>
+                <tr>
+                  <td data-percent="70">70%</td>
+                  <td class="weightResult">-</td>
+                  <td>12</td>
+                </tr>
+                <tr>
+                  <td data-percent="65">65%</td>
+                  <td class="weightResult">-</td>
+                  <td>16</td>
+                </tr>
+                <tr>
+                  <td data-percent="60">60%</td>
+                  <td class="weightResult">-</td>
+                  <td>20</td>
+                </tr>
+                <tr>
+                  <td data-percent="55">55%</td>
+                  <td class="weightResult">-</td>
+                  <td>24</td>
+                </tr>
+                <tr>
+                  <td data-percent="50">50%</td>
+                  <td class="weightResult">-</td>
+                  <td>30</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </main>
+      <aside>
+        <h2>KG to LBS</h2>
+        <p>1kg = 2.2 lbs</p>
+        <p>100kg = 220 lbs</p>
+      </aside>
+    </div>
+
     <footer>
       <p>Informatika és IT architektúra alapjai projektfeladat</p>
       <p>Made by Stadler Áron - BCX716 - Corvinus</p>
